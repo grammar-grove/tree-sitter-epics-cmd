@@ -1,0 +1,28 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "epics_cmd",
+      "camelcase": "EpicsCmd",
+      "scope": "source.epics-cmd",
+      "path": ".",
+      "file-types": ["cmd"],
+      "highlights": "queries/highlights.scm",
+      "injection-regex": "^epics-cmd$"
+    }
+  ],
+  "metadata": {
+    "links": {
+      "repository": "https://github.com/grammar-grove/tree-sitter-epics-cmd"
+    },
+    "version": "0.1.0",
+    "license": "MIT",
+    "description": "EPICS IOC shell command grammar for tree-sitter",
+    "authors": [
+      {
+        "name": "Minijackson",
+        "email": "minijackson@riseup.net"
+      }
+    ]
+  }
+}
